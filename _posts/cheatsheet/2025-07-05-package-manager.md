@@ -99,14 +99,14 @@ sudo scoop install monoid-NF
 scoop bucket add iyokan-jp https://github.com/tetradice/scoop-iyokan-jp
 scoop install sakura-editor
 
-# scoop bucket add scoop-bucket-ioridazo https://github.com/ioridazo/scoop-bucket-ioridazo
-# scoop install scoop-bucket-ioridazo/lhaplus
-# scoop install scoop-bucket-ioridazo/adminer
-# scoop install scoop-bucket-ioridazo/VC_redist.x64
-# scoop install scoop-bucket-ioridazo/zipkin
-# scoop install scoop-bucket-ioridazo/kibana
-# scoop install scoop-bucket-ioridazo/elastic-agent
-# scoop install scoop-bucket-ioridazo/logstash
+# scoop bucket add scoop-bucket-dazoyee https://github.com/dazoyee/scoop-bucket-dazoyee
+# scoop install scoop-bucket-dazoyee/lhaplus
+# scoop install scoop-bucket-dazoyee/adminer
+# scoop install scoop-bucket-dazoyee/VC_redist.x64
+# scoop install scoop-bucket-dazoyee/zipkin
+# scoop install scoop-bucket-dazoyee/kibana
+# scoop install scoop-bucket-dazoyee/elastic-agent
+# scoop install scoop-bucket-dazoyee/logstash
 
 scoop bucket add shibadog https://github.com/shibadog/my-bucket2
 scoop install gcviewer
